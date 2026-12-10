@@ -6,6 +6,7 @@
     "imagem": "https://picsum.photos/seed/teclado/400/300",
     "link": "https://exemplo.com/teclado",
     "descricao": "Switch red, layout ABNT2, conexão sem fio e bateria de longa duração.",
+    "categoria": "Tecnologia",
     "prioridade": "alta",
     "comprado": false,
     "criadoEm": "2026-12-01T10:00:00.000Z"
@@ -17,6 +18,7 @@
     "imagem": "https://picsum.photos/seed/mouse/400/300",
     "link": "https://exemplo.com/mouse",
     "descricao": "Sensor óptico de 16000 DPI, 6 botões programáveis.",
+    "categoria": "Tecnologia",
     "prioridade": "media",
     "comprado": false,
     "criadoEm": "2026-12-02T14:30:00.000Z"
@@ -28,6 +30,7 @@
     "imagem": "https://picsum.photos/seed/monitor/400/300",
     "link": "https://exemplo.com/monitor",
     "descricao": "Painel IPS, 144Hz, resolução QHD, 1ms de resposta.",
+    "categoria": "Tecnologia",
     "prioridade": "alta",
     "comprado": false,
     "criadoEm": "2026-12-03T09:15:00.000Z"
@@ -39,6 +42,7 @@
     "imagem": "https://picsum.photos/seed/suporte/400/300",
     "link": "https://exemplo.com/suporte",
     "descricao": "Alumínio, altura ajustável, dobrável.",
+    "categoria": "Casa",
     "prioridade": "baixa",
     "comprado": true,
     "criadoEm": "2026-12-04T18:45:00.000Z"
