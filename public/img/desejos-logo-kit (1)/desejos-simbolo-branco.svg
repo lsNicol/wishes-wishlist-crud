@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <g transform="rotate(7 32.00 32.00)"><path d="M27.84,17.00 H44.16 Q48.00,17.00 48.00,20.84 V49.00 L36.00,40.68 L24.00,49.00 V20.84 Q24.00,17.00 27.84,17.00 Z" fill="none" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="1.60" stroke-linejoin="round"/></g>
+  <g transform="rotate(-7 32.00 32.00)"><path d="M23.84,16.00 H40.16 Q44.00,16.00 44.00,19.84 V48.00 L32.00,39.68 L20.00,48.00 V19.84 Q20.00,16.00 23.84,16.00 Z M30.70,22.96 H33.30 V26.86 H37.20 V29.46 H33.30 V33.36 H30.70 V29.46 H26.80 V26.86 H30.70 Z" fill="#FFFFFF" fill-rule="evenodd"/></g>
+</svg>
