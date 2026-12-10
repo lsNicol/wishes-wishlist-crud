@@ -5,9 +5,52 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="CRUD para lista de desejos">
   <title>WishList CRUD</title>
+  <link rel="icon" type="image/x-icon" href="/img/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
-  <h1>Wishlist</h1>
+  <header id="header">
+    <a class="logo" href="/">
+      <img src="/img/wishes-icon.svg" alt="Icon Wishes.">
+      <img src="/img/wishes-title.svg" alt="Title Wishes.">
+    </a>
+    <button id="btn-addItem" type="button">
+      <i class="fa-solid fa-plus"></i>
+      <span>Adicionar Item</span>
+    </button>
+  </header>
+
+  <main>
+    <span class="info-title">
+      <h2>Itens salvos</h2>
+      <span><p id="itens-count">0</p></span>
+    </span>
+
+    <ul class="lista-produtos" id="lista-produtos">
+      <li class="item">
+        <h3>Shrek</h3>
+        <img src="https://i.pinimg.com/736x/28/70/4b/28704ba874c81373d55783f64e2e0e52.jpg">
+        <p class="item__preco">100.0</p>
+        <span class="item__url">
+          <p>Link:</p>
+          <a href="https://meli.la/1Bv4tyA">URL</a>
+        </span>
+      </li> 
+      <li class="item">
+        <h3>Shrek</h3>
+        <img src="https://i.pinimg.com/736x/28/70/4b/28704ba874c81373d55783f64e2e0e52.jpg">
+      </li> 
+      <li class="item">
+        <h3>Shrek</h3>
+        <img src="https://i.pinimg.com/736x/28/70/4b/28704ba874c81373d55783f64e2e0e52.jpg">
+      </li> 
+    </ul>
+
+    <script src="/js/main.js"></script>
+  </main>
 </body>
 </html>
