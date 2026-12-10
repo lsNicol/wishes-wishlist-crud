@@ -9,4 +9,8 @@ app.use(express.json());
 
 app.use(express.static(path.join(__dirname, "..", "public")));
 
+app.get('/api/produtos', (req, res) =>{
+  res.sendFile(path.join(__dirname, 'data', 'produtos.json'));
+});
+
 app.listen(PORT);

@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "nome": "Teclado mecânico",
+    "preco": 349.9,
+    "imagem": "https://picsum.photos/seed/teclado/400/300",
+    "link": "https://exemplo.com/teclado",
+    "descricao": "Switch red, layout ABNT2, conexão sem fio e bateria de longa duração.",
+    "prioridade": "alta",
+    "comprado": false,
+    "criadoEm": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "nome": "Mouse sem fio",
+    "preco": 129.0,
+    "imagem": "https://picsum.photos/seed/mouse/400/300",
+    "link": "https://exemplo.com/mouse",
+    "descricao": "Sensor óptico de 16000 DPI, 6 botões programáveis.",
+    "prioridade": "media",
+    "comprado": false,
+    "criadoEm": "2026-12-02T14:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "nome": "Monitor 27 polegadas",
+    "preco": 1299.99,
+    "imagem": "https://picsum.photos/seed/monitor/400/300",
+    "link": "https://exemplo.com/monitor",
+    "descricao": "Painel IPS, 144Hz, resolução QHD, 1ms de resposta.",
+    "prioridade": "alta",
+    "comprado": false,
+    "criadoEm": "2026-12-03T09:15:00.000Z"
+  },
+  {
+    "id": 4,
+    "nome": "Suporte para notebook",
+    "preco": 89.9,
+    "imagem": "https://picsum.photos/seed/suporte/400/300",
+    "link": "https://exemplo.com/suporte",
+    "descricao": "Alumínio, altura ajustável, dobrável.",
+    "prioridade": "baixa",
+    "comprado": true,
+    "criadoEm": "2026-12-04T18:45:00.000Z"
+  }
+]
