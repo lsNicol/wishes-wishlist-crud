@@ -75,12 +75,45 @@ async function carregarItens(){
   const resposta = await fetch("/api/produtos");
   todosProdutos = await resposta.json();
   mostrarItens(todosProdutos);
+  addFiltros();
 }
 
 function mostrarItens(produtos){
   listaItens.replaceChildren();
   produtos.forEach(criarItem);
   contarItens();
+}
+
+const filtros = document.getElementById('filtros');
+let filtroAtivo = filtros.querySelector('button');
+
+function addFiltros(){
+  const mapa = new Map();
+  todosProdutos.forEach(item => {
+    const atual = item.categoria;
+    const count = mapa.get(atual) ?? 0;
+    mapa.set(atual, count+1);
+  });
+  const categorias = [...mapa].sort((a, b) => b[1]-a[1]).map(([nome]) => nome);
+  categorias.forEach(nome => {
+    const btnFiltro = document.createElement('button');
+    btnFiltro.textContent = nome;
+    filtros.appendChild(btnFiltro);
+  });
+ filtros.querySelectorAll('button').forEach(btnFiltro => {
+    btnFiltro.addEventListener('click', () =>{
+      aplicarFiltro(btnFiltro.textContent);
+      filtroAtivo.classList.remove('active');
+      btnFiltro.classList.add('active');
+      filtroAtivo = btnFiltro;
+    });
+  });
+}
+function aplicarFiltro(criterio){
+  let visiveis = todosProdutos.filter(item => item.categoria === criterio);
+  if (visiveis.length === 0)
+    visiveis = todosProdutos;
+  mostrarItens(visiveis);
 }
 
 carregarItens();
