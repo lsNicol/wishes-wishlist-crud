@@ -1,3 +1,5 @@
+let todosProdutos = [];
+
 const header = document.getElementById("header");
 const listaItens = document.getElementById("lista-produtos");
 const contador = document.getElementById("itens-count");
@@ -28,6 +30,7 @@ function criarItem(item){
   const li = criarElemento("li", "item");
   li.dataset.prioridade = item.prioridade;
   li.dataset.categoria = item.categoria;
+  li.dataset.id = item.id;
 
   const img = criarElemento("img", "item__img");
   img.src = item.imagem;
@@ -68,12 +71,16 @@ btnAddItem.addEventListener("click", () => {
   contarItens();
 });
 
-async function carregarItens(filters = null){
+async function carregarItens(){
   const resposta = await fetch("/api/produtos");
-  const produtos = await resposta.json();
+  todosProdutos = await resposta.json();
+  mostrarItens(todosProdutos);
+}
 
+function mostrarItens(produtos){
+  listaItens.replaceChildren();
   produtos.forEach(criarItem);
   contarItens();
 }
-contarItens();
+
 carregarItens();
