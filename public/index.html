@@ -35,7 +35,56 @@
     </div>
     <ul class="lista-produtos" id="lista-produtos"></ul>
 
-    <script src="/js/main.js"></script>
   </main>
+
+  <dialog class="modal modal-details" id="modal-details">
+    <button class="modal__close" aria-label="Fechar"></button>
+    <header class="modal__header">
+      <span class="modal__eyebrown eyebrown"></span>
+      <h2 class="modal__title"></h2>
+      <p class="modal__subtitle">Compare os preços que você salvou para este item</p>
+    </header>
+    <main class="modal__main">
+      <div class="modal__preview">
+        <img class="modal__img modal-details">
+        <span class="modal-details__about">
+          <span class="modal-details__prioridade"></span>
+          <span class="modal-details__categoria"></span>
+        </span>
+      </div>
+      <div class="modal__conteudo">
+       
+        <h3>Descrinção</h3>
+        <p class="modal__descr"></p>
+        <hr class="separador">
+        <section class="onde-comprar">
+          <header class="onde-comprar__header">
+            <h3 class="onde-comprar__titulo">Onde comprar</h3>
+            <span class="onde-comprar__contador">3 links</span>
+          </header>
+          <ul class="onde-comprar__lista">
+            <li class="loja">
+              <div class="loja__info">
+                <h4 class="loja__nome"></h4>
+                <a class="loja__link" href="" target="_blank"><i class="fa-solid fa-arrow-up-right"></i></a>
+              </div>
+              <div class="loja__valor">
+                <p class="loja__preco"></p>
+                <p class="loja__selo"></p>
+              </div>
+            </li>
+          </ul>
+        </section>
+      </div>
+    </main>
+    <footer class="modal__footer">
+      <span class="modal__actions">
+        <button class="modal-details__fechar">Fechar</button>
+        <button class="modal-details__editar"><i class="fa-solid fa-pencil"></i> Editar item</button>
+      </span>
+    </footer>
+  </dialog>
+
+  <script src="/js/main.js"></script>
 </body>
 </html>
