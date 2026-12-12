@@ -1,4 +1,5 @@
 let todosProdutos = [];
+const produtosPorId = new Map();
 
 const header = document.getElementById("header");
 const listaItens = document.getElementById("lista-produtos");
@@ -74,6 +75,7 @@ btnAddItem.addEventListener("click", () => {
 async function carregarItens(){
   const resposta = await fetch("/api/produtos");
   todosProdutos = await resposta.json();
+  todosProdutos.forEach(item => produtosPorId.set(item.id, item));
   mostrarItens(todosProdutos);
   addFiltros();
 }
@@ -115,5 +117,48 @@ function aplicarFiltro(criterio){
     visiveis = todosProdutos;
   mostrarItens(visiveis);
 }
+
+const modal = document.getElementById('modal-details');
+function abrirModal(item){
+  const header = modal.querySelector('.modal__header');
+  const eyebrown = header.querySelector('.modal__eyebrown');
+  const nome = header.querySelector('.modal__title');
+  nome.textContent = item.nome;
+  eyebrown.textContent = `${item.categoria} / Item salvo`;
+
+  const main = modal.querySelector('.modal__main');
+  const preview = main.querySelector('.modal__preview');
+  const img = preview.querySelector('.modal__img');
+  img.src = item.imagem;
+  img.alt = item.nome;
+
+  const spanAbout = preview.querySelector('.modal-details__about');
+  const prioridade = spanAbout.querySelector('.modal-details__prioridade');
+  prioridade.textContent = `Prioridade ${item.prioridade}`;
+  const categoria = spanAbout.querySelector('.modal-details__categoria');
+  categoria.textContent = item.categoria;
+
+  const conteudo = main.querySelector('.modal__conteudo');
+  const descr = conteudo.querySelector('.modal__descr');
+  descr.textContent = item.descricao;
+
+  const ondeComprar = main.querySelector('.onde-comprar__header');
+  const countLinks = ondeComprar.querySelector('.onde-comprar__contador');
+  countLinks.textContent = `${item.urls.length} ${plural('link', item.urls.length)} de exemplo`;
+
+  modal.showModal();
+}
+
+function plural(word, count) {
+  return count > 1? word+'s' : word;
+}
+
+listaItens.addEventListener('click', (event) => {
+  const card = event.target.closest('.item');
+  if (!card) return;
+  
+  const item = produtosPorId.get(Number(card.dataset.id));
+  abrirModal(item);
+});
 
 carregarItens();
