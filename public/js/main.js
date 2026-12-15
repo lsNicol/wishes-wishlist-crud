@@ -109,6 +109,29 @@ function aplicarFiltro(criterio){
   mostrarItens(visiveis);
 }
 
+function criarLoja(loja, menorPreco){
+  const { hostname, pathname } = new URL(loja.url);
+  const li = criarElemento('li', 'loja');
+
+  const info = criarElemento('div', 'loja__info');
+  info.append(criarElemento('h4', 'loja__nome', loja.nome));
+  const link = criarElemento('a', 'loja__link', `${hostname}${pathname} `);
+  link.href = loja.url;
+  link.target = '_blank';
+  link.rel = 'noopener';
+  const icone = criarElemento('i', 'fa-solid');
+  icone.classList.add('fa-arrow-up-right');
+  link.append(icone);
+  info.append(link);
+
+  const valor = criarElemento('div', 'loja__valor');
+  valor.append(criarElemento('p', 'loja__preco', formatarPreco(loja.preco)));
+  if (menorPreco) valor.append(criarElemento('p', 'loja__selo', 'Menor preço'));
+
+  li.append(info, valor);
+  return li;
+}
+
 const modal = document.getElementById('modal-details');
 function abrirModal(item){
   const header = modal.querySelector('.modal__header');
@@ -135,7 +158,12 @@ function abrirModal(item){
 
   const ondeComprar = main.querySelector('.onde-comprar__header');
   const countLinks = ondeComprar.querySelector('.onde-comprar__contador');
-  countLinks.textContent = `${item.urls.length} ${plural('link', item.urls.length)} de exemplo`;
+  countLinks.textContent = `${item.lojas.length} ${plural('link', item.lojas.length)} de exemplo`;
+
+  const listaLojas = conteudo.querySelector('.onde-comprar__lista');
+  listaLojas.replaceChildren(...[...item.lojas]
+    .sort((a, b) => a.preco - b.preco)
+    .map((loja, i) => criarLoja(loja, i === 0)));
 
   modal.showModal();
 }

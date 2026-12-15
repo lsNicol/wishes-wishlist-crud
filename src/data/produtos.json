@@ -4,7 +4,28 @@
     "nome": "Fone sem fio",
     "preco": 249.9,
     "imagem": "https://picsum.photos/seed/fone-sem-fio/400/300",
-    "urls": ["https://exemplo.com/fone-sem-fio"],
+    "lojas": [
+      {
+        "nome": "Loja Áudio",
+        "url": "https://loja-audio.example/fone-sem-fio",
+        "preco": 249.9
+      },
+      {
+        "nome": "Loja Áudio",
+        "url": "https://loja-audio.example/fone-sem-fio",
+        "preco": 249.9
+      },
+      {
+        "nome": "Tech Shop",
+        "url": "https://tech-shop.example/fone-sem-fio",
+        "preco": 269.9
+      },
+      {
+        "nome": "Som & Cia",
+        "url": "https://som-e-cia.example/fone-sem-fio",
+        "preco": 289.9
+      }
+    ],
     "descricao": "Fone Bluetooth preto, com arco acolchoado. Quero comparar conforto e autonomia antes de escolher.",
     "categoria": "Tecnologia",
     "prioridade": "alta",
@@ -16,7 +37,23 @@
     "nome": "Luminária de mesa",
     "preco": 159.9,
     "imagem": "https://picsum.photos/seed/luminaria-de-mesa/400/300",
-    "urls": ["https://exemplo.com/luminaria-de-mesa"],
+    "lojas": [
+      {
+        "nome": "Loja Áudio",
+        "url": "https://loja-audio.example/luminaria-de-mesa",
+        "preco": 159.9
+      },
+      {
+        "nome": "Tech Shop",
+        "url": "https://tech-shop.example/luminaria-de-mesa",
+        "preco": 179.9
+      },
+      {
+        "nome": "Som & Cia",
+        "url": "https://som-e-cia.example/luminaria-de-mesa",
+        "preco": 199.9
+      }
+    ],
     "descricao": "Luminária com haste ajustável e luz quente para leitura ou trabalho.",
     "categoria": "Casa",
     "prioridade": "alta",
@@ -28,7 +65,23 @@
     "nome": "Tênis retrô",
     "preco": 329.9,
     "imagem": "https://picsum.photos/seed/tenis-retro/400/300",
-    "urls": ["https://exemplo.com/tenis-retro"],
+    "lojas": [
+      {
+        "nome": "Loja Áudio",
+        "url": "https://loja-audio.example/tenis-retro",
+        "preco": 329.9
+      },
+      {
+        "nome": "Tech Shop",
+        "url": "https://tech-shop.example/tenis-retro",
+        "preco": 349.9
+      },
+      {
+        "nome": "Som & Cia",
+        "url": "https://som-e-cia.example/tenis-retro",
+        "preco": 369.9
+      }
+    ],
     "descricao": "Tênis casual de inspiração retrô com solado de borracha.",
     "categoria": "Estilo",
     "prioridade": "media",
@@ -40,7 +93,23 @@
     "nome": "Câmera analógica",
     "preco": 549.9,
     "imagem": "https://picsum.photos/seed/camera-analogica/400/300",
-    "urls": ["https://exemplo.com/camera-analogica"],
+    "lojas": [
+      {
+        "nome": "Loja Áudio",
+        "url": "https://loja-audio.example/camera-analogica",
+        "preco": 549.9
+      },
+      {
+        "nome": "Tech Shop",
+        "url": "https://tech-shop.example/camera-analogica",
+        "preco": 569.9
+      },
+      {
+        "nome": "Som & Cia",
+        "url": "https://som-e-cia.example/camera-analogica",
+        "preco": 589.9
+      }
+    ],
     "descricao": "Câmera compacta para filme de 35 mm com flash integrado.",
     "categoria": "Fotografia",
     "prioridade": "media",
@@ -52,7 +121,23 @@
     "nome": "Poltrona de leitura",
     "preco": 899.9,
     "imagem": "https://picsum.photos/seed/poltrona-de-leitura/400/300",
-    "urls": ["https://exemplo.com/poltrona-de-leitura"],
+    "lojas": [
+      {
+        "nome": "Loja Áudio",
+        "url": "https://loja-audio.example/poltrona-de-leitura",
+        "preco": 899.9
+      },
+      {
+        "nome": "Tech Shop",
+        "url": "https://tech-shop.example/poltrona-de-leitura",
+        "preco": 919.9
+      },
+      {
+        "nome": "Som & Cia",
+        "url": "https://som-e-cia.example/poltrona-de-leitura",
+        "preco": 939.9
+      }
+    ],
     "descricao": "Poltrona estofada com braços e encosto alto para o canto de leitura.",
     "categoria": "Casa",
     "prioridade": "baixa",
@@ -64,7 +149,23 @@
     "nome": "Relógio de pulso",
     "preco": 399.9,
     "imagem": "https://picsum.photos/seed/relogio-de-pulso/400/300",
-    "urls": ["https://exemplo.com/relogio-de-pulso"],
+    "lojas": [
+      {
+        "nome": "Loja Áudio",
+        "url": "https://loja-audio.example/relogio-de-pulso",
+        "preco": 399.9
+      },
+      {
+        "nome": "Tech Shop",
+        "url": "https://tech-shop.example/relogio-de-pulso",
+        "preco": 419.9
+      },
+      {
+        "nome": "Som & Cia",
+        "url": "https://som-e-cia.example/relogio-de-pulso",
+        "preco": 439.9
+      }
+    ],
     "descricao": "Relógio analógico com mostrador minimalista e pulseira ajustável.",
     "categoria": "Estilo",
     "prioridade": "baixa",
