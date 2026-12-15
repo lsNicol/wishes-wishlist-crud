@@ -169,6 +169,20 @@ function abrirModal(item){
   limitarLista(listaLojas);
 }
 
+modal.addEventListener('click', (event) => {
+  if (event.target === modal) modal.close();
+});
+
+modal.querySelectorAll('.modal__close, .modal-details__fechar')
+  .forEach(btn  => btn.addEventListener('click', () => modal.close()));
+
+modal.querySelectorAll('.modal__close, .modal-details__fechar')
+  .forEach(btn => btn.addEventListener('click', () => modal.close()));
+
+modal.addEventListener('click', (event) => {
+  if (event.target === modal) modal.close();
+});
+
 const LIMITE_LOJAS = 3;
 function limitarLista(lista){
   const rolavel = lista.children.length > LIMITE_LOJAS;
