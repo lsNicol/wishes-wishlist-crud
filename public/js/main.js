@@ -1,3 +1,6 @@
+import { formatarPreco, plural } from '/js/utils/format.js';
+import { criarElemento } from '/js/utils/dom.js';
+
 let todosProdutos = [];
 const produtosPorId = new Map();
 
@@ -10,18 +13,6 @@ function contarItens(){
   contador.textContent = listaItens.querySelectorAll(".item").length;
 }
 
-function formatarPreco(preco){
-  return preco.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
-}
-
-function criarElemento(tag, classe, texto){
-  const elemento = document.createElement(tag);
-  elemento.classList.add(classe);
-  if (texto) {
-    elemento.textContent = texto;
-  }
-  return elemento;
-}
 const nomesPrioridade = {
   alta: "Alta",
   media: "Média",
@@ -147,10 +138,6 @@ function abrirModal(item){
   countLinks.textContent = `${item.urls.length} ${plural('link', item.urls.length)} de exemplo`;
 
   modal.showModal();
-}
-
-function plural(word, count) {
-  return count > 1? word+'s' : word;
 }
 
 listaItens.addEventListener('click', (event) => {
