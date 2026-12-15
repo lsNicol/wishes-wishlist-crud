@@ -166,7 +166,26 @@ function abrirModal(item){
     .map((loja, i) => criarLoja(loja, i === 0)));
 
   modal.showModal();
+  limitarLista(listaLojas);
 }
+
+const LIMITE_LOJAS = 3;
+function limitarLista(lista){
+  const rolavel = lista.children.length > LIMITE_LOJAS;
+  lista.classList.toggle('onde-comprar__lista--rolavel', rolavel);
+  lista.classList.remove('onde-comprar__lista--fim');
+  lista.scrollTop = 0;
+  lista.style.maxHeight = '';
+  if (!rolavel) return;
+  const ultimo = lista.children[LIMITE_LOJAS - 1];
+  lista.style.maxHeight = `${ultimo.offsetTop + ultimo.offsetHeight * 0.6}px`;
+}
+
+modal.querySelector('.onde-comprar__lista').addEventListener('scroll', (event) => {
+  const lista = event.currentTarget;
+  const fim = lista.scrollTop + lista.clientHeight >= lista.scrollHeight - 1;
+  lista.classList.toggle('onde-comprar__lista--fim', fim);
+});
 
 listaItens.addEventListener('click', (event) => {
   const card = event.target.closest('.item');

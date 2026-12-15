@@ -362,6 +362,19 @@ button, input, select, textarea{
   gap: var(--space-3);
 }
 
+.onde-comprar__lista--rolavel{
+  position: relative;
+  overflow-y: auto;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 2.5rem), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 2.5rem), transparent);
+}
+.onde-comprar__lista--rolavel::-webkit-scrollbar{ display: none; }
+.onde-comprar__lista--fim{
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+
 .loja{
   display: flex;
   justify-content: space-between;
